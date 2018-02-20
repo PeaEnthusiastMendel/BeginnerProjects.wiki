@@ -2,6 +2,7 @@
 ---
 
 Just another repository.
+
 My way of tracking my progress at learning python, using my Raspberry Pi 3 B.
 
 ## Exercises #
@@ -9,16 +10,19 @@ My way of tracking my progress at learning python, using my Raspberry Pi 3 B.
 2.
 3.
 
+
 ## Projects #
 1.
 2.
 3.
-  
+ 
+ 
 ## Todo #
 1. 
 2. 
 3. 
-  
+ 
+ 
 ## Resources: #
 * [Sololearn](https://www.sololearn.com/courses/)
 * [Datacamp](https://www.datacamp.com/courses/intro-to-python-for-data-science)
