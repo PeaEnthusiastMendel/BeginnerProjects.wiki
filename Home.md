@@ -8,8 +8,9 @@ My way of tracking my progress at learning python, using my Raspberry Pi 3 B.
 
 ## Open Projects #  
 _Projects that are in development, or are planned for development_  
+_Links to open projects may be unstable, as directories change often_  
   
-* [temp](https://www.google.com "Google's Homepage")  
+* [Alarm Clock](https://github.com/Shrekinator/BeginnerProjects/tree/alarm-revision/dispersed-alarm)  
 * [temp](https://www.google.com "Google's Homepage")  
 * [temp](https://www.google.com "Google's Homepage")  
  
