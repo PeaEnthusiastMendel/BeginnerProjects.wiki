@@ -11,16 +11,19 @@ _Projects that are in development, or are planned for development_
 _Links to open projects may be unstable, as directories change often_  
   
 * [Alarm Clock](https://github.com/Shrekinator/BeginnerProjects/tree/alarm-revision/dispersed-alarm)  
-* [temp](https://www.google.com "Google's Homepage")  
-* [temp](https://www.google.com "Google's Homepage")  
+
  
  
 ## Closed Projects #  
 _Finished projects, that could become open again If I decide to improve upon them_  
   
 * [temp](https://www.google.com "Google's Homepage")  
-* [temp](https://www.google.com "Google's Homepage")  
-* [temp](https://www.google.com "Google's Homepage")  
+ 
+
+## Practice Folder #
+
+* [temp](https://www.google.com "Google's Homepage") 
+
  
  
 ## Resources: #
